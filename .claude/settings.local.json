@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(npm run *)",
+      "Bash(echo \"=== task output ===\"; cat /private/tmp/claude-501/-Users-charlesbrandow-Desktop-projects-meeting-assistant/a863215e-65d3-4f17-95c8-4a6d21779fce/tasks/bknvixlr6.output; echo \"=== dev log ===\"; head -12 /tmp/clarity-dev.log)",
+      "Bash(PORT=3007 npm run dev)",
+      "Read(//tmp/**)",
+      "Bash(break)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://localhost:3007)",
+      "Bash(echo \"HTTP status: $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:3007\\)\")",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(curl -s -o /dev/null -w \"localhost:3000 -> %{http_code}\\\\n\" http://localhost:3000)"
+    ]
+  }
+}
